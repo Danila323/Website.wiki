@@ -1,7 +1,7 @@
 # Проект
 **Цель проекта:** написать сайт для автосервиса.
 ## Технологии
-* За структуру и дизайн сайта будет отвечать [HTML](https://github.com/Danila323/Proekt/wiki/HTML) и CSS
+* За структуру и дизайн сайта будут отвечать [HTML](https://github.com/Danila323/Proekt/wiki/HTML) и [CSS](https://github.com/Danila323/Proekt/wiki/CSS)
 * Язык программирования: PHP, JavaScript
 * В качестве базы данных будет использоваться MySQL
 ## Возможности сайта
